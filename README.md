@@ -2,4 +2,5 @@ Aditya Deb's Personal PortfolioThis is the repository for my personal portfolio 
 Navigate to the project directory:cd your-repo-name
 Install NPM packages:npm install
 Start the development server:npm run dev
-The application will be available at http://localhost:5173.Live DemoYou can view the live version of the portfolio here: [Link to your deployed website]
+The application will be available at http://localhost:5173.Live Demo
+You can view the live version of the portfolio here: [Link to your deployed website]
