@@ -1,12 +1,5 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Aditya Deb's Personal PortfolioThis is the repository for my personal portfolio website, a modern and expressive single-page application built with React and Tailwind CSS. It showcases my skills, projects, and a little bit about me in a visually engaging way.FeaturesLive Animated Background: A subtle, dynamic particle animation creates an immersive "deep space" theme.Custom Cursor: An interactive cursor with a glowing trail that follows the user's movement.Expressive UI: A modern design with gradient text, glowing elements, and custom backgrounds for project cards.Interactive Tooltips: Hover over any skill to see a stylish popup with more information.Responsive Design: The portfolio is fully responsive and looks great on all devices, from mobile phones to desktops.Technologies UsedReact: A JavaScript library for building user interfaces.Tailwind CSS: A utility-first CSS framework for rapid UI development.Lucide React: A library of beautiful and consistent icons.Getting StartedTo get a local copy up and running, follow these simple steps.PrerequisitesMake sure you have Node.js and npm installed on your machine. You can download them from nodejs.org.InstallationClone the repo:git clone https://github.com/adityadeb977/your-repo-name.git
+Navigate to the project directory:cd your-repo-name
+Install NPM packages:npm install
+Start the development server:npm run dev
+The application will be available at http://localhost:5173.Live DemoYou can view the live version of the portfolio here: [Link to your deployed website]
